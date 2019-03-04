@@ -1,1 +1,1 @@
-This wiki page serves to help users of [bvf](https://github.com/Matthew-Mosior/Basic-Variant-Filter) better understand filtration strings and way to compose useful unix pipelines using **bvf**.
+This wiki page serves to help users of **bvf** better understand filtration strings and way to compose useful unix pipelines using **bvf**.
