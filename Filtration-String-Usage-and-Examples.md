@@ -37,6 +37,6 @@ The following operators are supported by **bvf**:<br/>
 The following examples will help guide users through more complex filtration situations.<br/><br/>
 **Example 1: Simple cat** -> This example shows the default behavior of the program.<br/><br/>
 
-|Input                  |Output                        |
-|-----------------------|------------------------------|
-|`$ ./bvf inputfile.tsv`|                              |
+|File |Input                  |Output                        |
+|-----|-----------------------|------------------------------|
+|```blahbajd\newefwef```      |`$ ./bvf inputfile.tsv`|      |
