@@ -39,4 +39,4 @@ The following examples will help guide users through more complex filtration sit
 
 |File |Input                  |Output                        |
 |-----|-----------------------|------------------------------|
-|`TUMOR.AD	NORMAL.AD	TUMOR.AF	MUTATION<br>22,42	1,3	2.3	missense<br>34,56	6,4	6.6	noncoding<br>TUMOR.AD	NORMAL.AD	TUMOR.AF	MUTATION<br>23,42	45,32	4.5	missense`|`$ ./bvf inputfile.tsv`|      |
+|TUMOR.AD	NORMAL.AD	TUMOR.AF	MUTATION<br>22,42	1,3	2.3	missense<br>34,56	6,4	6.6	noncoding<br>TUMOR.AD	NORMAL.AD	TUMOR.AF	MUTATION<br>23,42	45,32	4.5	missense`|`$ ./bvf inputfile.tsv|      |
