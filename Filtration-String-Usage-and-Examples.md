@@ -32,3 +32,11 @@ The following operators are supported by **bvf**:<br/>
 - **<=** : Less than or equal to 
 - **==** : Equality 
 
+## Filtration String Examples
+
+The following examples will help guide users through more complex filtration situations.<br/><br/>
+**Example 1: Simple cat** -> This example shows the default behavior of the program.<br/><br/>
+
+|Input                  |Output                        |
+|-----------------------|------------------------------|
+|`$ ./bvf inputfile.tsv`|                              |
