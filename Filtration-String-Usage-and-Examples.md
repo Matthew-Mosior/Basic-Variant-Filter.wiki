@@ -28,5 +28,7 @@ The following operators are supported by **bvf**:<br/>
 ## Supported Operations within Filtration Strings
 
 The following operators are supported by **bvf**:<br/>
-- 
+- **>=** : Greater than or equal to
+- **<=** : Less than or equal to 
+- **==** : Equality 
 
