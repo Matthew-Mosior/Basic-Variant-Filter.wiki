@@ -11,3 +11,22 @@ A single **filtration string** is made up of four discrete components:<br/><br/>
 - **Structure**: The structure of the data within the column that **bvf** filters on.
 - **Operation**: The operation to perform on the data within the column that **bvf** filters on.
 - **Comparison**: The comparison to perform on the operation-transformed data within the column that **bvf** filters on.
+
+## Supported Structures within Filtration Strings
+
+The following structures are supported by **bvf**:<br/>
+- **x,y**: This structure should be used for two-piece data (i.e. 32,54)
+- **x**: This structure should be used for one-piece data (2.241)
+
+## Supported Operations within Filtration Strings
+
+The following operators are supported by **bvf**:<br/>
+- **+**: Addition
+- **-**: Subtraction
+- **|**: Null (do nothing)
+
+## Supported Operations within Filtration Strings
+
+The following operators are supported by **bvf**:<br/>
+- 
+
