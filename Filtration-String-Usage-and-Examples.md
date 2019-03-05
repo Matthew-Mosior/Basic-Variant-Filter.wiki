@@ -39,4 +39,4 @@ The following examples will help guide users through more complex filtration sit
 
 |File             |Input                   |Output            |
 |-----------------|------------------------|------------------|
-|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|$ ./bvf inputfile.tsv|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|
+|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.46.17%20AM.png "Input")|$ ./bvf inputfile.tsv|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.46.17%20AM.png "Input")|
