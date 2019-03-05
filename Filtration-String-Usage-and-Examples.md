@@ -21,9 +21,9 @@ The following structures are supported by **bvf**:<br/>
 ## Supported Operations within Filtration Strings
 
 The following operators are supported by **bvf**:<br/>
-- **+**: Addition
-- **-**: Subtraction
-- **|**: Null (do nothing)
+- **+** : Addition
+- **-** : Subtraction
+- **|** : Null (do nothing)
 
 ## Supported Operations within Filtration Strings
 
