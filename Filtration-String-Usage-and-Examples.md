@@ -38,5 +38,5 @@ The following examples will help guide users through more complex filtration sit
 **Example 1: Simple cat** -> This example shows the default behavior of the program.<br/><br/>
 
 |File             |Input                   |Output            |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|  `$ ./bvf inputfile.tsv`  |![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|
+|-----------------|------------------------|------------------|
+|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|$ ./bvf inputfile.tsv|![alt text](https://github.com/Matthew-Mosior/Basic-Variant-Filter/blob/master/img/wiki/Screen%20Shot%202019-03-05%20at%2011.28.53%20AM.png "Input")|
