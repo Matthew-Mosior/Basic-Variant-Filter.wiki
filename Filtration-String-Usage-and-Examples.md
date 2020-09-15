@@ -25,7 +25,7 @@ The following operators are supported by **bvf**:<br/>
 - **-** : Subtraction
 - **|** : Null (do nothing)
 
-## Supported Operations within Filtration Strings
+## Supported Comparisons within Filtration Strings
 
 The following operators are supported by **bvf**:<br/>
 - **>=** : Greater than or equal to
